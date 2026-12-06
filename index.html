@@ -413,7 +413,7 @@ function renderBoard(){
     if(j.source==='Jobicy')chips.push('<span class="chip">Jobicy</span>');
     if(j.salary_min||j.salary_max){chips.push('<span class="chip sal">'+(j.salary_min&&j.salary_max?money(j.salary_min)+' – '+money(j.salary_max):money(j.salary_min||j.salary_max))+' CAD</span>');}
     var title=j.url?'<a href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">'+esc(j.title)+'</a>':esc(j.title);
-    var when=a===null?'Date not listed':(a<=0?'Posted today':(a===1?'Posted 1 day ago':'Posted '+a+' days ago'));
+    var lbl=(j.source==='LinkedIn'||j.source==='Eluta')?'Added ':'Posted ';var when=a===null?'Date not listed':(a<=0?lbl+'today':(a===1?lbl+'1 day ago':lbl+a+' days ago'));
     return '<div class="job'+(fresh?' fresh':'')+(t?' '+t:'')+'"><h3>'+title+'</h3><div class="meta">'+esc(j.company||'Company not listed')+' · '+esc(j.location||'Canada')+' · <span class="when">'+when+'</span></div>'+
       '<div class="chips">'+chips.join('')+'</div><div class="actions">'+
       '<button class="'+(t==='kept'?'on-keep':'')+'" data-i="'+esc(j.id)+'" data-t="kept">'+(t==='kept'?'✓ Kept':'Keep')+'</button>'+
