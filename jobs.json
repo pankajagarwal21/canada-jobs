@@ -1,27 +1,5 @@
 [
  {
-  "title": "Senior QA Engineer",
-  "company": "Airtm",
-  "location": "Remote (LATAM,  Canada,  USA)",
-  "province": "",
-  "arrangement": "Remote",
-  "job_type": "Full Time",
-  "posted": "2026-12-19",
-  "url": "https://jobicy.com/jobs/155766-senior-qa-engineer-3",
-  "source": "Jobicy"
- },
- {
-  "title": "Product Owner, Growth",
-  "company": "Flex",
-  "location": "Remote (Brazil,  Canada,  Mexico,  USA)",
-  "province": "",
-  "arrangement": "Remote",
-  "job_type": "Full Time",
-  "posted": "2026-12-19",
-  "url": "https://jobicy.com/jobs/155770-product-owner-growth",
-  "source": "Jobicy"
- },
- {
   "title": "Technical Program Manager",
   "company": "Morgan McKinley",
   "location": "Toronto, ON",
@@ -88,17 +66,26 @@
   "source": "LinkedIn"
  },
  {
-  "title": "Senior Business Systems Analyst, NetSuite",
-  "company": "Fullscript",
-  "location": "Remote (Canada)",
+  "title": "Senior QA Engineer",
+  "company": "Airtm",
+  "location": "Remote (LATAM,  Canada,  USA)",
   "province": "",
   "arrangement": "Remote",
   "job_type": "Full Time",
-  "posted": "2026-12-18",
-  "url": "https://jobicy.com/jobs/169776-senior-business-systems-analyst-netsuite",
-  "source": "Jobicy",
-  "salary_min": 100000,
-  "salary_max": 138000
+  "posted": "2026-12-19",
+  "url": "https://jobicy.com/jobs/155766-senior-qa-engineer-3",
+  "source": "Jobicy"
+ },
+ {
+  "title": "Product Owner, Growth",
+  "company": "Flex",
+  "location": "Remote (Brazil,  Canada,  Mexico,  USA)",
+  "province": "",
+  "arrangement": "Remote",
+  "job_type": "Full Time",
+  "posted": "2026-12-19",
+  "url": "https://jobicy.com/jobs/155770-product-owner-growth",
+  "source": "Jobicy"
  },
  {
   "title": "Product Manager, Digital",
@@ -266,52 +253,17 @@
   "source": "Indeed"
  },
  {
-  "title": "Staff Technical Program Manager - Incident Management and Risk",
-  "company": "Lightspeed Commerce",
+  "title": "Senior Business Systems Analyst, NetSuite",
+  "company": "Fullscript",
   "location": "Remote (Canada)",
   "province": "",
   "arrangement": "Remote",
   "job_type": "Full Time",
-  "posted": "2026-12-17",
-  "url": "https://jobicy.com/jobs/169533-staff-technical-program-manager-incident-management-and-risk",
-  "source": "Jobicy"
- },
- {
-  "title": "Staff Technical Program Manager, Agentic Engineering",
-  "company": "Lightspeed Commerce",
-  "location": "Remote (Canada)",
-  "province": "",
-  "arrangement": "Remote",
-  "job_type": "Full Time",
-  "posted": "2026-12-17",
-  "url": "https://jobicy.com/jobs/169538-staff-technical-program-manager-agentic-engineering",
+  "posted": "2026-12-18",
+  "url": "https://jobicy.com/jobs/169776-senior-business-systems-analyst-netsuite",
   "source": "Jobicy",
-  "salary_min": 160000,
-  "salary_max": 180000
- },
- {
-  "title": "Senior Product Manager (Credit Cards) - Canada",
-  "company": "NerdWallet",
-  "location": "Remote (Canada)",
-  "province": "",
-  "arrangement": "Remote",
-  "job_type": "Full Time",
-  "posted": "2026-12-17",
-  "url": "https://jobicy.com/jobs/162663-senior-product-manager-credit-cards-canada",
-  "source": "Jobicy",
-  "salary_min": 135000,
-  "salary_max": 226000
- },
- {
-  "title": "Staff Product Manager, Self-Hosted and Connected Temporal",
-  "company": "Temporal Technologies",
-  "location": "Remote (Canada,  USA)",
-  "province": "",
-  "arrangement": "Remote",
-  "job_type": "Full Time",
-  "posted": "2026-12-17",
-  "url": "https://jobicy.com/jobs/162622-staff-product-manager-self-hosted-and-connected-temporal",
-  "source": "Jobicy"
+  "salary_min": 100000,
+  "salary_max": 138000
  },
  {
   "title": "Product Owner",
@@ -556,14 +508,51 @@
   "source": "LinkedIn"
  },
  {
-  "title": "Senior Product Manager, Operations & Commercialization",
-  "company": "Serve Robotics",
+  "title": "Staff Technical Program Manager - Incident Management and Risk",
+  "company": "Lightspeed Commerce",
+  "location": "Remote (Canada)",
+  "province": "",
+  "arrangement": "Remote",
+  "job_type": "Full Time",
+  "posted": "2026-12-17",
+  "url": "https://jobicy.com/jobs/169533-staff-technical-program-manager-incident-management-and-risk",
+  "source": "Jobicy"
+ },
+ {
+  "title": "Staff Technical Program Manager, Agentic Engineering",
+  "company": "Lightspeed Commerce",
+  "location": "Remote (Canada)",
+  "province": "",
+  "arrangement": "Remote",
+  "job_type": "Full Time",
+  "posted": "2026-12-17",
+  "url": "https://jobicy.com/jobs/169538-staff-technical-program-manager-agentic-engineering",
+  "source": "Jobicy",
+  "salary_min": 160000,
+  "salary_max": 180000
+ },
+ {
+  "title": "Senior Product Manager (Credit Cards) - Canada",
+  "company": "NerdWallet",
+  "location": "Remote (Canada)",
+  "province": "",
+  "arrangement": "Remote",
+  "job_type": "Full Time",
+  "posted": "2026-12-17",
+  "url": "https://jobicy.com/jobs/162663-senior-product-manager-credit-cards-canada",
+  "source": "Jobicy",
+  "salary_min": 135000,
+  "salary_max": 226000
+ },
+ {
+  "title": "Staff Product Manager, Self-Hosted and Connected Temporal",
+  "company": "Temporal Technologies",
   "location": "Remote (Canada,  USA)",
   "province": "",
   "arrangement": "Remote",
   "job_type": "Full Time",
-  "posted": "2026-12-16",
-  "url": "https://jobicy.com/jobs/162331-senior-product-manager-operations-commercialization",
+  "posted": "2026-12-17",
+  "url": "https://jobicy.com/jobs/162622-staff-product-manager-self-hosted-and-connected-temporal",
   "source": "Jobicy"
  },
  {
@@ -609,6 +598,17 @@
   "posted": "2026-12-16",
   "url": "https://to.indeed.com/aazxy88rgftk",
   "source": "Indeed"
+ },
+ {
+  "title": "Senior Product Manager, Operations & Commercialization",
+  "company": "Serve Robotics",
+  "location": "Remote (Canada,  USA)",
+  "province": "",
+  "arrangement": "Remote",
+  "job_type": "Full Time",
+  "posted": "2026-12-16",
+  "url": "https://jobicy.com/jobs/162331-senior-product-manager-operations-commercialization",
+  "source": "Jobicy"
  },
  {
   "title": "Project Execution Lead",
@@ -820,17 +820,6 @@
   "source": "Indeed"
  },
  {
-  "title": "Product Manager - Administration & Governance",
-  "company": "Supabase",
-  "location": "Remote (Anywhere)",
-  "province": "",
-  "arrangement": "Remote",
-  "job_type": "Full Time",
-  "posted": "2026-12-14",
-  "url": "https://jobicy.com/jobs/168900-product-manager-administration-governance",
-  "source": "Jobicy"
- },
- {
   "title": "Senior IT Project Manager",
   "company": "ADEO Digital",
   "location": "Ottawa, ON",
@@ -851,6 +840,17 @@
   "posted": "2026-12-14",
   "url": "https://to.indeed.com/aach2ts2jr2t",
   "source": "Indeed"
+ },
+ {
+  "title": "Product Manager - Administration & Governance",
+  "company": "Supabase",
+  "location": "Remote (Anywhere)",
+  "province": "",
+  "arrangement": "Remote",
+  "job_type": "Full Time",
+  "posted": "2026-12-14",
+  "url": "https://jobicy.com/jobs/168900-product-manager-administration-governance",
+  "source": "Jobicy"
  },
  {
   "title": "Salesforce Project Manager / Scrum Master",
@@ -928,28 +928,6 @@
   "posted": "2026-12-13",
   "url": "https://www.linkedin.com/jobs/view/4492593974/",
   "source": "LinkedIn"
- },
- {
-  "title": "Product Manager - Auth",
-  "company": "Supabase",
-  "location": "Remote (Anywhere)",
-  "province": "",
-  "arrangement": "Remote",
-  "job_type": "Full Time",
-  "posted": "2026-12-13",
-  "url": "https://jobicy.com/jobs/161691-product-manager-auth",
-  "source": "Jobicy"
- },
- {
-  "title": "Junior Project Manager",
-  "company": "Canonical",
-  "location": "Remote (APAC,  LATAM,  Canada,  USA)",
-  "province": "",
-  "arrangement": "Remote",
-  "job_type": "Full Time",
-  "posted": "2026-12-13",
-  "url": "https://jobicy.com/jobs/150369-junior-project-manager",
-  "source": "Jobicy"
  },
  {
   "title": "Implementation Project Management",
@@ -3204,281 +3182,6 @@
   "job_type": "",
   "posted": "2026-11-29",
   "url": "https://www.linkedin.com/jobs/view/4493896619/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Project Manager",
-  "company": "SearchLabs",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495836436/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Senior Consultant, Portfolio Management & Implementation",
-  "company": "CIBC",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495884938/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Associate, Strategic Programs",
-  "company": "BMO",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4493930903/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Senior Project Manager",
-  "company": "GeologicAI",
-  "location": "Canada",
-  "province": "",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495826091/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Project Coordination Manager, Digital Delivery Practice",
-  "company": "RBC",
-  "location": "Mississauga, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495887368/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Delivery Lead",
-  "company": "Scotiabank",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4476844739/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Project Manager, Field Services",
-  "company": "Bell",
-  "location": "Mississauga, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495570039/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Project Delivery Manager",
-  "company": "TD",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495567064/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Delivery Lead",
-  "company": "Enercare Inc.",
-  "location": "Markham, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4484881954/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Technical Delivery Manager",
-  "company": "Deloitte",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4487554107/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Senior Project Coordinator",
-  "company": "Scotiabank",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4486543401/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Scrum Master",
-  "company": "Fujitsu",
-  "location": "Ottawa, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4476903266/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Senior Project Manager",
-  "company": "Lavasource",
-  "location": "Canada",
-  "province": "",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495075761/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Scrum Master",
-  "company": "Sobeys",
-  "location": "Mississauga, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495565227/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Project Manager",
-  "company": "Capco",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495539570/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Project Management Enablement Sr. Specialist",
-  "company": "McKesson",
-  "location": "Mississauga, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4487511638/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Assistant Project Manager",
-  "company": "TalentSphere Staffing Solutions",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4467791172/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Project Manager, Business Innovation and Operations Management - 6 Month Contract (Hybrid, Toronto)",
-  "company": "Law Society of Ontario",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495510885/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Senior Project Manager",
-  "company": "Investment Management Corporation of Ontario (IMCO)",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4489845245/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Project Manager, Digital Transformation (1 year Contract)",
-  "company": "Girl Guides of Canada",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4485863690/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Project Horizon - Senior Project Manager, ICAT",
-  "company": "The Hospital for Sick Children",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495597501/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Manager, Product Owner",
-  "company": "Scotiabank",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4486076035/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Lead Project Manager - (AI-DLC)",
-  "company": "RBC",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495554260/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Scrum Master II",
-  "company": "TD",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495545943/",
-  "source": "LinkedIn"
- },
- {
-  "title": "Project Manager/Scrum Master (Principal Consultant)",
-  "company": "Capco",
-  "location": "Toronto, ON",
-  "province": "ON",
-  "arrangement": "",
-  "job_type": "",
-  "posted": "2026-11-28",
-  "url": "https://www.linkedin.com/jobs/view/4495532834/",
   "source": "LinkedIn"
  }
 ]
